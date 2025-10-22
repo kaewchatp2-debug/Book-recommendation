@@ -1,0 +1,49 @@
+.text-center-div {
+    text-align: center;    /* จัดตัวอักษรให้อยู่ตรงกลางแนวนอน */
+    display: flex;         /* ใช้ flexbox เพื่อจัดแนวเนื้อหา */
+    flex-direction: column;
+    justify-content: center; /* จัดให้อยู่กลางแนวตั้ง (ถ้าความสูงกำหนดไว้) */
+    align-items: center;     /* จัดให้อยู่กลางแนวนอน */ }
+
+.orange-background {
+  background-color: #5F1106;
+}
+
+.cream-text {
+  color: #FEFBDC;
+}
+
+.indent-first-line {
+  text-indent: 60px; /* เยื้องบรรทัดแรก 30 พิกเซล */
+}
+
+.text-shadow {
+  font-size: 24px; /* ขนาดตัวอักษร */
+  color: #FEFBDC; /* สีตัวอักษร */
+  text-shadow: 6px 6px 8px rgba(0, 0, 0, 0.5); /* เงาด้านหลัง */
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Noto Serif Thai', serif;
+  font-weight: 600;
+  color: #222;
+  line-height: 1.4;
+}
+
+p {
+  font-family: 'Maitree', serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+ .bar {
+  width: 100%;
+  background-color: #fcedc4;
+  color: #ffffff;
+  border: none;
+  border-radius: 0;
+  margin: 0;
+  padding: 0.5rem 1rem;
+}
